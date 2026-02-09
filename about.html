@@ -1,0 +1,1252 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>À propos - Neon Site</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a href="index.html" class="logo">HEHEHEHA</a>
+      <div class="nav-links">
+        <a href="index.html">Accueil</a>
+        <a href="about.html">À propos</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+ <!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Nom de ton entreprise</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #050816;
+      --bg-alt: #0b1020;
+      --accent: #4f46e5;
+      --accent-soft: rgba(79, 70, 229, 0.15);
+      --text: #f9fafb;
+      --muted: #9ca3af;
+      --card: #111827;
+      --border: #1f2937;
+      --radius: 14px;
+      --shadow-soft: 0 18px 45px rgba(0,0,0,0.45);
+      --transition: 0.25s ease;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: radial-gradient(circle at top, #111827 0, #020617 45%, #000 100%);
+      color: var(--text);
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* Layout */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(18px);
+      background: linear-gradient(to bottom, rgba(2,6,23,0.95), rgba(2,6,23,0.75), transparent);
+      border-bottom: 1px solid rgba(148,163,184,0.15);
+    }
+
+    .nav {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.9rem;
+    }
+
+    .logo-mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 20%, #a855f7, #4f46e5 40%, #22c55e 100%);
+      box-shadow: 0 0 25px rgba(79,70,229,0.8);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    .nav-links a {
+      position: relative;
+      color: var(--muted);
+      transition: color var(--transition);
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -0.35rem;
+      width: 0;
+      height: 2px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #4f46e5, #22c55e);
+      transition: width var(--transition);
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .btn-nav {
+      padding: 0.55rem 1.1rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148,163,184,0.4);
+      background: radial-gradient(circle at top left, rgba(79,70,229,0.2), rgba(15,23,42,0.95));
+      color: var(--text);
+      font-size: 0.85rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      cursor: pointer;
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition), background var(--transition);
+      box-shadow: 0 12px 30px rgba(15,23,42,0.75);
+    }
+
+    .btn-nav span {
+      font-size: 1.1rem;
+    }
+
+    .btn-nav:hover {
+      transform: translateY(-1px);
+      border-color: rgba(129,140,248,0.9);
+      box-shadow: 0 18px 45px rgba(15,23,42,0.95);
+      background: radial-gradient(circle at top left, rgba(79,70,229,0.35), rgba(15,23,42,1));
+    }
+
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+
+    section {
+      padding: 4rem 0;
+      border-bottom: 1px solid rgba(15,23,42,0.9);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 2.5rem;
+      gap: 1rem;
+    }
+
+    .section-title {
+      font-family: "Montserrat", sans-serif;
+      font-size: 1.6rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #e5e7eb;
+    }
+
+    .section-kicker {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--accent);
+    }
+
+    .section-subtitle {
+      max-width: 420px;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    /* Hero (Accueil) */
+    #accueil {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: 3rem;
+      align-items: center;
+      padding-top: 3rem;
+    }
+
+    .hero-kicker {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+
+    .hero-title {
+      font-family: "Montserrat", sans-serif;
+      font-size: clamp(2.4rem, 4vw, 3.1rem);
+      line-height: 1.1;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero-title span {
+      background: linear-gradient(120deg, #4f46e5, #a855f7, #22c55e);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero-text {
+      color: var(--muted);
+      font-size: 0.98rem;
+      max-width: 480px;
+      margin-bottom: 1.8rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      align-items: center;
+      margin-bottom: 1.8rem;
+    }
+
+    .btn-primary {
+      padding: 0.85rem 1.6rem;
+      border-radius: 999px;
+      border: none;
+      background: linear-gradient(120deg, #4f46e5, #22c55e);
+      color: #f9fafb;
+      font-size: 0.95rem;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      box-shadow: 0 18px 45px rgba(79,70,229,0.55);
+      transition: transform var(--transition), box-shadow var(--transition), filter var(--transition);
+    }
+
+    .btn-primary span {
+      font-size: 1.2rem;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.05);
+      box-shadow: 0 22px 55px rgba(79,70,229,0.75);
+    }
+
+    .btn-ghost {
+      padding: 0.8rem 1.4rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148,163,184,0.4);
+      background: rgba(15,23,42,0.8);
+      color: var(--muted);
+      font-size: 0.9rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: border-color var(--transition), color var(--transition), background var(--transition), transform var(--transition);
+    }
+
+    .btn-ghost span {
+      font-size: 1.1rem;
+    }
+
+    .btn-ghost:hover {
+      border-color: rgba(148,163,184,0.9);
+      color: #e5e7eb;
+      background: rgba(15,23,42,1);
+      transform: translateY(-1px);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .hero-meta-item strong {
+      display: block;
+      font-size: 1.1rem;
+      color: #e5e7eb;
+    }
+
+    .hero-card {
+      position: relative;
+      border-radius: 26px;
+      background: radial-gradient(circle at top left, rgba(79,70,229,0.35), rgba(15,23,42,0.98));
+      padding: 1.6rem 1.5rem;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(148,163,184,0.25);
+      overflow: hidden;
+      isolation: isolate;
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      inset: -40%;
+      background:
+        radial-gradient(circle at 0% 0%, rgba(79,70,229,0.35), transparent 55%),
+        radial-gradient(circle at 100% 0%, rgba(34,197,94,0.25), transparent 55%),
+        radial-gradient(circle at 50% 100%, rgba(168,85,247,0.25), transparent 55%);
+      opacity: 0.7;
+      z-index: -1;
+    }
+
+    .hero-card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.4rem;
+    }
+
+    .hero-pill {
+      padding: 0.35rem 0.8rem;
+      border-radius: 999px;
+      background: rgba(15,23,42,0.75);
+      border: 1px solid rgba(148,163,184,0.4);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: #e5e7eb;
+    }
+
+    .hero-status {
+      font-size: 0.75rem;
+      color: #bbf7d0;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .hero-status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: #22c55e;
+      box-shadow: 0 0 12px rgba(34,197,94,0.9);
+    }
+
+    .hero-card-title {
+      font-family: "Montserrat", sans-serif;
+      font-size: 1.1rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .hero-card-text {
+      font-size: 0.85rem;
+      color: #e5e7eb;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .hero-tag {
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      background: rgba(15,23,42,0.85);
+      border: 1px solid rgba(148,163,184,0.35);
+      font-size: 0.7rem;
+      color: #e5e7eb;
+    }
+
+    .hero-metrics {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.8rem;
+      color: #e5e7eb;
+    }
+
+    .hero-metrics span {
+      display: block;
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+
+    /* Cards grid */
+    .grid {
+      display: grid;
+      gap: 1.6rem;
+    }
+
+    .grid-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .grid-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .card {
+      background: radial-gradient(circle at top left, rgba(15,23,42,0.95), rgba(2,6,23,1));
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 1.4rem 1.3rem;
+      box-shadow: 0 14px 35px rgba(0,0,0,0.55);
+      position: relative;
+      overflow: hidden;
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition), background var(--transition);
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: -40%;
+      background: radial-gradient(circle at top, rgba(79,70,229,0.18), transparent 60%);
+      opacity: 0;
+      transition: opacity var(--transition);
+      z-index: -1;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 22px 55px rgba(0,0,0,0.75);
+      border-color: rgba(129,140,248,0.7);
+      background: radial-gradient(circle at top left, rgba(15,23,42,1), rgba(2,6,23,1));
+    }
+
+    .card:hover::before {
+      opacity: 1;
+    }
+
+    .card-kicker {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--accent);
+      margin-bottom: 0.4rem;
+    }
+
+    .card-title {
+      font-family: "Montserrat", sans-serif;
+      font-size: 1rem;
+      margin-bottom: 0.4rem;
+      color: #e5e7eb;
+    }
+
+    .card-text {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 0.9rem;
+    }
+
+    .card-meta {
+      font-size: 0.8rem;
+      color: #9ca3af;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .card-pill {
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      background: rgba(15,23,42,0.9);
+      border: 1px solid rgba(148,163,184,0.4);
+      font-size: 0.7rem;
+      color: #e5e7eb;
+    }
+
+    .card-link {
+      font-size: 0.8rem;
+      color: #a5b4fc;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .card-link span {
+      font-size: 1rem;
+    }
+
+    /* À propos */
+    .about-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: 2.5rem;
+      align-items: flex-start;
+    }
+
+    .timeline {
+      border-left: 1px solid rgba(55,65,81,0.9);
+      padding-left: 1.4rem;
+      margin-top: 0.5rem;
+    }
+
+    .timeline-item {
+      margin-bottom: 1.4rem;
+      position: relative;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: -1.55rem;
+      top: 0.2rem;
+      width: 10px;
+      height: 10px;
+      border-radius: 999px;
+      background: #4f46e5;
+      box-shadow: 0 0 12px rgba(79,70,229,0.9);
+    }
+
+    .timeline-year {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+      margin-bottom: 0.1rem;
+    }
+
+    .timeline-title {
+      font-size: 0.95rem;
+      color: #e5e7eb;
+      margin-bottom: 0.1rem;
+    }
+
+    .timeline-text {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .values-list {
+      display: grid;
+      gap: 0.8rem;
+      margin-top: 1rem;
+    }
+
+    .value-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .value-icon {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: rgba(34,197,94,0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #4ade80;
+      font-size: 0.9rem;
+    }
+
+    /* Services */
+    .services-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 1.4rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      background: rgba(15,23,42,0.9);
+      border: 1px solid rgba(148,163,184,0.4);
+      font-size: 0.75rem;
+      color: #e5e7eb;
+      margin-bottom: 0.7rem;
+    }
+
+    .badge span {
+      font-size: 0.9rem;
+    }
+
+    /* Portfolio */
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 1rem;
+    }
+
+    .tag {
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      background: rgba(15,23,42,0.9);
+      border: 1px solid rgba(55,65,81,0.9);
+      font-size: 0.75rem;
+      color: #e5e7eb;
+    }
+
+    /* Blog */
+    .blog-meta {
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-bottom: 0.4rem;
+    }
+
+    /* Contact */
+    .contact-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      gap: 2.5rem;
+      align-items: flex-start;
+    }
+
+    form {
+      display: grid;
+      gap: 1rem;
+    }
+
+    label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+      margin-bottom: 0.25rem;
+      display: block;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 0.7rem 0.8rem;
+      border-radius: 10px;
+      border: 1px solid rgba(55,65,81,0.9);
+      background: rgba(15,23,42,0.95);
+      color: #e5e7eb;
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color var(--transition), box-shadow var(--transition), background var(--transition);
+    }
+
+    input:focus,
+    textarea:focus {
+      border-color: rgba(129,140,248,0.9);
+      box-shadow: 0 0 0 1px rgba(129,140,248,0.4);
+      background: rgba(15,23,42,1);
+    }
+
+    textarea {
+      min-height: 130px;
+      resize: vertical;
+    }
+
+    .contact-info {
+      font-size: 0.9rem;
+      color: var(--muted);
+      display: grid;
+      gap: 1rem;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.7rem;
+    }
+
+    .contact-icon {
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      background: rgba(79,70,229,0.18);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      color: #a5b4fc;
+    }
+
+    .contact-label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: #9ca3af;
+      margin-bottom: 0.1rem;
+    }
+
+    .contact-value {
+      color: #e5e7eb;
+    }
+
+    footer {
+      border-top: 1px solid rgba(15,23,42,0.9);
+      padding: 1.5rem 1.5rem 2rem;
+      max-width: 1120px;
+      margin: 0 auto;
+      font-size: 0.8rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: #9ca3af;
+    }
+
+    .footer-links a:hover {
+      color: #e5e7eb;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      #accueil,
+      .about-layout,
+      .contact-layout {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero-card {
+        order: -1;
+      }
+
+      .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .grid-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav {
+        padding-inline: 1rem;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      main {
+        padding-inline: 1rem;
+      }
+
+      #accueil {
+        padding-top: 2rem;
+      }
+
+      .grid-3,
+      .grid-2 {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      section {
+        padding-block: 3rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav class="nav">
+      <div class="logo">
+        <div class="logo-mark"></div>
+        <span>Ton Entreprise</span>
+      </div>
+      <div class="nav-links">
+        <a href="#accueil">Accueil</a>
+        <a href="#a-propos">À propos</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Réalisations</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a href="#contact" class="btn-nav">
+        <span>●</span> Devis rapide
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Accueil (si tu as déjà ta page, adapte juste le contenu) -->
+    <section id="accueil">
+      <div>
+        <div class="hero-kicker">Studio digital & stratégie</div>
+        <h1 class="hero-title">
+          On conçoit des expériences <span>qui donnent envie d’agir.</span>
+        </h1>
+        <p class="hero-text">
+          Nom de ton entreprise accompagne les marques ambitieuses dans la création de sites web, d’identités visuelles
+          et d’expériences digitales qui convertissent vraiment.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn-primary">
+            Discuter de mon projet <span>↗</span>
+          </a>
+          <a href="#portfolio" class="btn-ghost">
+            Voir les réalisations <span>⟶</span>
+          </a>
+        </div>
+        <div class="hero-meta">
+          <div class="hero-meta-item">
+            <strong>+50</strong>
+            projets livrés
+          </div>
+          <div class="hero-meta-item">
+            <strong>4,9/5</strong>
+            satisfaction moyenne
+          </div>
+          <div class="hero-meta-item">
+            <strong>3</strong>
+            secteurs clés : B2B, retail, créateurs
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <div class="hero-card-header">
+          <div class="hero-pill">Dashboard projet en temps réel</div>
+          <div class="hero-status">
+            <span class="hero-status-dot"></span>
+            Projets en cours
+          </div>
+        </div>
+        <h3 class="hero-card-title">Votre site, piloté comme un produit.</h3>
+        <p class="hero-card-text">
+          Suivi des tâches, validations, contenus et livrables centralisés. Vous savez toujours où en est votre projet.
+        </p>
+        <div class="hero-tags">
+          <div class="hero-tag">UX & UI design</div>
+          <div class="hero-tag">Branding</div>
+          <div class="hero-tag">Développement web</div>
+          <div class="hero-tag">SEO ready</div>
+        </div>
+        <div class="hero-metrics">
+          <div>
+            <span>–32%</span>
+            de temps de lancement
+          </div>
+          <div>
+            <span>+47%</span>
+            de leads qualifiés
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- À propos -->
+    <section id="a-propos">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">À propos</div>
+          <h2 class="section-title">Une équipe, une vision claire.</h2>
+        </div>
+        <p class="section-subtitle">
+          Nous combinons stratégie, design et technologie pour créer des expériences digitales qui servent vos objectifs
+          business, pas seulement votre image.
+        </p>
+      </div>
+
+      <div class="about-layout">
+        <div>
+          <p style="color: var(--muted); font-size: 0.95rem; margin-bottom: 1.4rem;">
+            Basés à [ta ville], nous accompagnons des entreprises, startups et créateurs qui veulent un site web
+            élégant, rapide et pensé pour la conversion. Pas de blabla, des résultats mesurables.
+          </p>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-year">2019</div>
+              <div class="timeline-title">Lancement du studio</div>
+              <div class="timeline-text">
+                Création de Nom de ton entreprise avec une idée simple : rendre le digital plus clair et plus efficace.
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-year">2021</div>
+              <div class="timeline-title">Premiers projets internationaux</div>
+              <div class="timeline-text">
+                Collaboration avec des clients en Europe et au Canada sur des projets web à forte valeur ajoutée.
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-year">2024</div>
+              <div class="timeline-title">Studio full-service</div>
+              <div class="timeline-text">
+                De la stratégie de marque au développement, nous couvrons l’ensemble de la chaîne digitale.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="badge">
+            <span>★</span> Nos valeurs
+          </div>
+          <div class="values-list">
+            <div class="value-item">
+              <div class="value-icon">✓</div>
+              <div>
+                <strong>Clarté</strong><br />
+                Nous vulgarisons le digital pour que chaque décision soit comprise et assumée.
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon">⚡</div>
+              <div>
+                <strong>Réactivité</strong><br />
+                Des échanges rapides, des livrables réguliers, pas de projet qui traîne pendant des mois.
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon">🎯</div>
+              <div>
+                <strong>Résultats</strong><br />
+                Chaque page, chaque section a un objectif précis : informer, rassurer ou convertir.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+      <div class="section-header">
+        <div>
+          <br><div class="section-kicker">Services</div>
+          <h2 class="section-title">Ce qu’on fait pour toi.</h2>
+        </div>
+        <p class="section-subtitle">
+          <br><br>Des offres claires, pensées pour s’adapter à ton niveau de maturité digitale : lancement, refonte ou
+          accélération.
+        </p>
+      </div>
+
+      <p class="services-note">
+        Chaque projet commence par un workshop pour clarifier ton positionnement, tes cibles et tes objectifs. Ensuite,
+        on construit un site qui sert vraiment ton business.
+      </p>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-kicker">Offre 01</div>
+          <h3 class="card-title">Site vitrine sur-mesure</h3>
+          <p class="card-text">
+            Idéal pour présenter ton activité, rassurer tes prospects et générer des prises de contact qualifiées.
+          </p>
+          <div class="tags">
+            <span class="tag">UX & UI</span>
+            <span class="tag">Responsive</span>
+            <span class="tag">SEO ready</span>
+          </div>
+          <div class="card-meta">
+            <span class="card-pill">Délais moyens : 3–5 semaines</span>
+            <a href="#contact" class="card-link">Demander un devis <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-kicker">Offre 02</div>
+          <h3 class="card-title">Refonte complète</h3>
+          <p class="card-text">
+            Tu as déjà un site, mais il ne te ressemble plus ou ne convertit pas ? On repart sur de bonnes bases.
+          </p>
+          <div class="tags">
+            <span class="tag">Audit</span>
+            <span class="tag">Stratégie</span>
+            <span class="tag">Design system</span>
+          </div>
+          <div class="card-meta">
+            <span class="card-pill">+ idéal pour sites existants</span>
+            <a href="#contact" class="card-link">Parler de ma refonte <span>⟶</span></a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-kicker">Offre 03</div>
+          <h3 class="card-title">Accompagnement continu</h3>
+          <p class="card-text">
+            On devient ton équipe digitale externalisée : mises à jour, nouvelles pages, optimisation des performances.
+          </p>
+          <div class="tags">
+            <span class="tag">Maintenance</span>
+            <span class="tag">Optimisation</span>
+            <span class="tag">A/B testing</span>
+          </div>
+          <div class="card-meta">
+            <span class="card-pill">Forfait mensuel</span>
+            <a href="#contact" class="card-link">Découvrir les formules <span>➝</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Réalisations</div>
+          <h2 class="section-title">Des projets qui parlent pour nous.</h2>
+        </div>
+        <p class="section-subtitle">
+          Une sélection de projets récents. Chaque site a été pensé pour une cible précise et un objectif clair.
+        </p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-kicker">Site e-commerce</div>
+          <h3 class="card-title">Marque de prêt-à-porter éthique</h3>
+          <p class="card-text">
+            Refonte complète du site, simplification du parcours d’achat et mise en avant des engagements de la marque.
+          </p>
+          <div class="tags">
+            <span class="tag">+38% de conversion</span>
+            <span class="tag">Shopify</span>
+            <span class="tag">Storytelling</span>
+          </div>
+          <div class="card-meta">
+            <span class="card-pill">Identité & site</span>
+            <a href="#" class="card-link">Voir le projet <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-kicker">Site B2B</div>
+          <h3 class="card-title">Cabinet de conseil</h3>
+          <p class="card-text">
+            Positionnement clarifié, pages services structurées et mise en place de formulaires de prise de rendez-vous.
+          </p>
+          <div class="tags">
+            <span class="tag">+52% de leads</span>
+            <span class="tag">WordPress</span>
+            <span class="tag">SEO</span>
+          </div>
+          <div class="card-meta">
+            <span class="card-pill">Stratégie & contenu</span>
+            <a href="#" class="card-link">Voir le projet <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-kicker">Site créateur</div>
+          <h3 class="card-title">Portfolio d’un photographe</h3>
+          <p class="card-text">
+            Site minimaliste, rapide, avec une mise en avant forte des visuels et un système de prise de contact simple.
+          </p>
+          <div class="tags">
+            <span class="tag">Performance</span>
+            <span class="tag">Galeries</span>
+            <span class="tag">Mobile first</span>
+          </div>
+          <div class="card-meta">
+            <span class="card-pill">Design sur-mesure</span>
+            <a href="#" class="card-link">Voir le projet <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-kicker">Landing page</div>
+          <h3 class="card-title">Lancement d’un SaaS</h3>
+          <p class="card-text">
+            Landing page orientée conversion avec argumentaire clair, preuves sociales et call-to-action bien placés.
+          </p>
+          <div class="tags">
+            <span class="tag">+24% d’inscriptions</span>
+            <span class="tag">Copywriting</span>
+            <span class="tag">Analytics</span>
+          </div>
+          <div class="card-meta">
+            <span class="card-pill">Go-to-market</span>
+            <a href="#" class="card-link">Voir le projet <span>↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Blog -->
+    <section id="blog">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Blog</div>
+          <h2 class="section-title">Partager ce qu’on apprend.</h2>
+        </div>
+        <p class="section-subtitle">
+          Des articles courts et concrets sur le design, le web et la stratégie digitale pour les entreprises.
+        </p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="blog-meta">Stratégie · 6 min de lecture</div>
+          <h3 class="card-title">3 erreurs fréquentes sur les sites B2B</h3>
+          <p class="card-text">
+            Des pages services trop floues, des CTA cachés, et un discours centré sur vous plutôt que sur vos clients.
+          </p>
+          <a href="#" class="card-link">Lire l’article <span>↗</span></a>
+        </article>
+
+        <article class="card">
+          <div class="blog-meta">Design · 4 min de lecture</div>
+          <h3 class="card-title">Comment structurer une page d’accueil efficace</h3>
+          <p class="card-text">
+            Hero, preuves sociales, offres, réassurance : l’ordre des sections compte plus que tu ne le penses.
+          </p>
+          <a href="#" class="card-link">Lire l’article <span>↗</span></a>
+        </article>
+
+        <article class="card">
+          <div class="blog-meta">SEO · 5 min de lecture</div>
+          <h3 class="card-title">Les bases du SEO pour un site vitrine</h3>
+          <p class="card-text">
+            Quelques bonnes pratiques simples à mettre en place dès la création de ton site pour être visible.
+          </p>
+          <a href="#" class="card-link">Lire l’article <span>↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Contact</div>
+          <h2 class="section-title">On parle de ton projet ?</h2>
+        </div>
+        <p class="section-subtitle">
+          Quelques infos sur ton projet, et on revient vers toi sous 24h avec une première proposition.
+        </p>
+      </div>
+
+      <div class="contact-layout">
+        <div>
+          <form action="https://formspree.io/f/mqeeenbr" method="POST">
+  <div>
+    <label for="name">Nom / entreprise</label>
+    <input type="text" id="name" name="name" required />
+  </div>
+
+  <div>
+    <label for="email">Email</label>
+    <input type="email" id="email" name="_replyto" required />
+  </div>
+
+  <div>
+    <label for="budget">Budget estimé</label>
+    <input type="text" id="budget" name="budget" />
+  </div>
+
+  <div>
+    <label for="message">Parle-nous de ton projet</label>
+    <textarea id="message" name="message" required></textarea>
+  </div>
+
+  <button type="submit" class="btn-primary">
+    Envoyer ma demande <span>↗</span>
+  </button>
+</form>
+        </div>
+
+        <aside class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">✉</div>
+            <div>
+              <div class="contact-label">Email</div>
+              <div class="contact-value">contact@tonentreprise.fr</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">☎</div>
+            <div>
+              <div class="contact-label">Téléphone</div>
+              <div class="contact-value">+33 (0)6 00 00 00 00</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <div class="contact-label">Basés à</div>
+              <div class="contact-value">[Ta ville], France · Clients partout en francophonie</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">⏱</div>
+            <div>
+              <div class="contact-label">Disponibilités</div>
+              <div class="contact-value">Du lundi au vendredi · 9h – 18h</div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>© <span id="year"></span> Nom de ton entreprise — Tous droits réservés.</div>
+    <div class="footer-links">
+      <a href="#accueil">Retour en haut</a>
+      <a href="#a-propos">À propos</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </footer>
+
+  <script>
+    // Année automatique dans le footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
